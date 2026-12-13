@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Contact by SIDDHARTHA</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4fc;
+    color: #102c4e;
+}
+
+header {
+    background: #062d59;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 23px;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66d5ff;
+}
+
+.hero {
+    background: linear-gradient(120deg, #1262b2, #092d59);
+    color: white;
+    padding: 35px 20px;
+}
+
+.hero-content {
+    max-width: 1050px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.hero h2 span {
+    color: #ffdc45;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 210px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 12px;
+    background: #e5efff;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 12px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1.15fr 0.95fr;
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 14px #102c4e15;
+    border: 1px solid #dce6f2;
+}
+
+.card-heading {
+    background: #064783;
+    color: white;
+    padding: 17px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+h3 {
+    color: #064783;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #c5d3e5;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    background: #0755a5;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #063b75;
+}
+
+.result {
+    background: #f1f6fd;
+    padding: 18px;
+    margin-top: 18px;
+    border-radius: 9px;
+    white-space: pre-wrap;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.hidden {
+    display: none;
+}
+
+.notice {
+    background: #e0efff;
+    padding: 13px;
+    border-radius: 9px;
+    line-height: 1.6;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.about-photo {
+    width: 105px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #125da4;
+    float: right;
+    margin: 0 0 12px 15px;
+}
+
+footer {
+    background: #062d59;
+    color: white;
+    text-align: center;
+    padding: 25px 12px;
+    line-height: 1.8;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 175px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="brand">
+        <h1>🎓 Student Contact</h1>
+        <p>by SIDDHARTHA</p>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#application">Application</a>
+        <a href="#ask">Ask Me</a>
+        <a href="#profile">Profile</a>
+    </nav>
+</header>
+
+
+<!-- WELCOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div>
+            <h2>
+                👋 Welcome to Home of
+                <br>
+                <span>Mr. Siddhartha</span>
+            </h2>
+
+            <p>
+                A platform created to help students
+                communicate, learn and grow together.
+            </p>
+
+            <p>🎓 Student Communication Portal</p>
+        </div>
+
+        <div style="text-align:center">
+            <img
+                src="siddhartha.jpg"
+                alt="Siddhartha's profile"
+                class="profile-photo"
+            >
+
+            <h3 style="color:white">
+                SIDDHARTHA YADAV
+            </h3>
+
+            <p>Student • Class 9</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="container">
+
+<div class="columns">
+
+<!-- APPLICATION GENERATOR -->
+
+<section class="card" id="application">
+
+    <div class="card-heading">
+        📄 Smart Application Generator
+    </div>
+
+    <div class="card-body">
+
+        <p>
+            Create a formal and well-structured
+            school application easily.
+        </p>
+
+        <label>Student Name</label>
+        <input id="studentName"
+        placeholder="Enter your full name">
+
+        <label>Class and Section</label>
+        <input id="studentClass"
+        placeholder="Example: Class 9 B">
+
+        <label>Application To</label>
+        <select id="receiver">
+            <option value="">Select recipient</option>
+            <option>Principal</option>
+            <option>Class Teacher</option>
+            <option>Subject Teacher</option>
+        </select>
+
+        <label>Application Type</label>
+        <select id="type">
+            <option value="">Select application type</option>
+            <option value="sick">Sick Leave</option>
+            <option value="leave">General Leave</option>
+            <option value="family">Family Function</option>
+            <option value="fee">Fee Concession</option>
+            <option value="absence">Explanation for Absence</option>
+            <option value="other">Other Application</option>
+        </select>
+
+        <label>Starting Date (if applicable)</label>
+        <input type="date" id="startDate">
+
+        <label>Ending Date (if applicable)</label>
+        <input type="date" id="endDate">
+
+        <label>Explain Your Reason</label>
+        <textarea id="reason"
+        placeholder="Write your reason in simple words..."></textarea>
+
+        <button onclick="generateApplication()">
+            Generate Application
+        </button>
+
+        <div id="applicationResult" class="hidden">
+
+            <h3>Your Formal Application</h3>
+
+            <div id="output" class="result"></div>
+
+            <button onclick="copyApplication()">
+                Copy Application
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+
+<div>
+
+<!-- ASK SIDDHARTHA -->
+
+<section class="card" id="ask">
+
+    <div class="card-heading">
+        💬 Ask Mr. Siddhartha
+    </div>
+
+    <div class="card-body">
+
+        <p>
+            Have a question, suggestion or idea?
+            Ask here.
+        </p>
+
+        <label>Your Name</label>
+        <input id="questionName"
+        placeholder="Enter your name">
+
+        <label>Your Class</label>
+        <input id="questionClass"
+        placeholder="Enter your class">
+
+        <label>Your Question</label>
+        <textarea id="questionText"
+        placeholder="Write your question here..."></textarea>
+
+        <button onclick="submitQuestion()">
+            ➤ Submit Question
+        </button>
+
+        <p id="questionMessage"></p>
+
+        <div class="notice">
+            This website is intended for school purposes.
+            Online question delivery and private replies
+            will be activated after connecting the secure
+            database.
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ABOUT ME -->
+
+<section class="card" id="profile">
+
+    <div class="card-heading">
+        👤 About Me
+    </div>
+
+    <div class="card-body">
+
+        <img
+            src="siddhartha.jpg"
+            alt="Siddhartha"
+            class="about-photo"
+        >
+
+        <h3>Hello! I am Siddhartha Yadav.</h3>
+
+        <p>
+            I created this platform to help students
+            communicate, ask questions and generate
+            formal applications.
+        </p>
+
+        <p>
+            My vision is to use technology to make
+            students' everyday school activities easier.
+        </p>
+
+        <p><i>Together for a better learning journey.</i></p>
+
+        <div style="clear:both"></div>
+
+    </div>
+</section>
+
+</div>
+</div>
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3 style="color:white">
+        🎓 Student Contact by SIDDHARTHA
+    </h3>
+
+    <p>For school-related communication only.</p>
+
+    <p>Success comes to those who never give up.</p>
+
+    <hr>
+
+    <p>Created for students of our school.</p>
+
+    <p>Version 3.0</p>
+
+</footer>
+
+
+<script>
+
+// APPLICATION GENERATOR
+
+function generateApplication() {
+
+    let name =
+    document.getElementById("studentName").value.trim();
+
+    let studentClass =
+    document.getElementById("studentClass").value.trim();
+
+    let receiver =
+    document.getElementById("receiver").value;
+
+    let type =
+    document.getElementById("type").value;
+
+    let reason =
+    document.getElementById("reason").value.trim();
+
+    let start =
+    document.getElementById("startDate").value;
+
+    let end =
+    document.getElementById("endDate").value;
+
+    if (!name || !studentClass || !receiver || !type || !reason) {
+        alert("Please complete all required fields.");
+        return;
+    }
+
+    if (start && end && end < start) {
+        alert("Ending date cannot be earlier than starting date.");
+        return;
+    }
+
+    let subject = "";
+    let introduction = "";
+
+    if (type === "sick") {
+
+        subject = "Application for Sick Leave";
+
+        introduction =
+        "I respectfully wish to inform you that I am unable to attend school due to health-related reasons. I kindly request you to grant me leave so that I can take proper rest and recover.";
+
+    } else if (type === "leave") {
+
+        subject = "Application for Leave";
+
+        introduction =
+        "I am writing this application to request permission to remain absent from school for the reason mentioned below.";
+
+    } else if (type === "family") {
+
+        subject = "Application for Leave Due to a Family Function";
+
+        introduction =
+        "I respectfully wish to inform you that an important family function requires my presence. Therefore, I kindly request permission to remain absent from school.";
+
+    } else if (type === "fee") {
+
+        subject = "Application for Fee Concession";
+
+        introduction =
+        "I respectfully request you to consider granting me a fee concession. Due to my family's financial circumstances, paying the full school fee is difficult at present.";
+
+    } else if (type === "absence") {
+
+        subject = "Application for Explanation of Absence";
+
+        introduction =
+        "I sincerely apologize for my absence from school. I would like to explain the circumstances that prevented me from attending my classes.";
+
+    } else {
+
+        subject = "Application for Your Kind Consideration";
+
+        introduction =
+        "I am writing this application to respectfully bring my request to your attention.";
+
+    }
+
+    let dateDetails = "";
+
+    if (start && end) {
+        dateDetails =
+        "\nRequested period: " + start + " to " + end;
+    } else if (start) {
+        dateDetails =
+        "\nRequested date: " + start;
+    }
+
+    let application =
+`To,
+The ${receiver},
+Shree Bhutan Devi Secondary School.
+
+Subject: ${subject}
+
+Respected Sir/Madam,
+
+${introduction}
+
+Details of my request:
+
+${reason}
+${dateDetails}
+
+I sincerely request you to understand my situation and kindly consider my application. I assure you that I will fulfil my academic responsibilities and follow the rules and regulations of the school.
+
+I shall be highly grateful for your understanding, support and kind consideration.
+
+Thank you for your valuable time.
+
+Yours obediently,
+
+${name}
+Class: ${studentClass}`;
+
+    document.getElementById("output").textContent =
+    application;
+
+    document.getElementById("applicationResult")
+    .classList.remove("hidden");
+
+}
+
+
+// COPY APPLICATION
+
+function copyApplication() {
+
+    let text =
+    document.getElementById("output").textContent;
+
+    if (navigator.clipboard) {
+
+        navigator.clipboard.writeText(text)
+        .then(function() {
+            alert("Application copied successfully!");
+        })
+        .catch(function() {
+            alert("Please copy the application manually.");
+        });
+
+    } else {
+        alert("Please copy the application manually.");
+    }
+}
+
+
+// QUESTION FORM - DEMONSTRATION
+
+function submitQuestion() {
+
+    let name =
+    document.getElementById("questionName").value.trim();
+
+    let studentClass =
+    document.getElementById("questionClass").value.trim();
+
+    let question =
+    document.getElementById("questionText").value.trim();
+
+    if (!name || !studentClass || !question) {
+        alert("Please complete all question fields.");
+        return;
+    }
+
+    document.getElementById("questionMessage").textContent =
+    "Thank you, " + name +
+    ". The online messaging service is not connected yet.";
+
+}
+
+</script>
+
+</body>
+</html>
+
+
+    
